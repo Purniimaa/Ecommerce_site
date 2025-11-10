@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 1</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <h1>Product Category</h1>
+    <br>
+    <label for="category-name">Enter Product Category</label>
+    <br>
+    <input type="text" placeholder="Enter Category" id="category-name">
+    <br><br>
+    <input type="button" value="Add Category" id="add-category">
+    <ol id="category">
+
+    </ol>
+    <div style="background-color:burlywood;border-radius: 20px; width:300px;">
+      <form id="category-item-form">
+
+        <select id="category-item" >
+          <option >Select Item</option>
+        </select><br>
+        item name : <input type="text" name="name" id="itm-name"><br>
+        item price : <input type="text" name="price" id="itm-price"><br>
+        <input type="submit" value="Add Item" id="add-item">
+      </form>
+      </div>
+    <script src="product_category_with_item.js"></script>
+</body>
+</html>

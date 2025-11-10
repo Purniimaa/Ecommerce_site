@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js" integrity="sha512-E8QSvWZ0eCLGk4km3hxSsNmGWbLtSCSUcewDQPQWZF6pEU8GlT8a5fF32wOl1i8ftdMhssTrF/OhyGWwonTcXA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+
+<body>
+    <h1>Products With Cart System</h1>
+    <div style="display: flex; gap : 20px; justify-content: space-around; align-items: start;">
+        <div id="products-list">
+            <h3>Product List</h3>
+            <ul id="products">
+
+            </ul>
+        </div>
+        <div id="carts-list" style="border: 2px solid red; height: 80vh; width: 400px; overflow-y: autp; position: relative;">
+            <h3>Cart List</h3>
+            <ul id="carts">
+            </ul>
+            <div style="padding: 10px; background-color: aquamarine; position: absolute; bottom: 0; left: 0; right: 0; justify-content: space-between; display: flex; align-items: center;">
+            <b id="grand-total"> Grand Total : 0</b>
+            <button onclick="store.checkoutAndPayWithEsewa()">Checkout</button>
+                </div>
+        </div>
+    </div>
+    <script src="product_with_cart.js"></script>
+</body>
+
+</html>
